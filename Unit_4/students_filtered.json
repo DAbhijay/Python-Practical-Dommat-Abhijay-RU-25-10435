@@ -1,0 +1,95 @@
+{
+    "threshold": 60,
+    "summary": {
+        "overall": {
+            "count": 12,
+            "mean": 69.67,
+            "min": 38.0,
+            "max": 95.0
+        },
+        "by_branch": {
+            "CE": {
+                "count": 2,
+                "mean": 71.0,
+                "min": 59.0,
+                "max": 83.0
+            },
+            "CSE": {
+                "count": 4,
+                "mean": 78.75,
+                "min": 54.0,
+                "max": 95.0
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 67.67,
+                "min": 45.0,
+                "max": 91.0
+            },
+            "ME": {
+                "count": 3,
+                "mean": 58.67,
+                "min": 38.0,
+                "max": 72.0
+            }
+        }
+    },
+    "students": [
+        {
+            "ID": 1,
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 78.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya Patel",
+            "Branch": "ECE",
+            "Score": 91.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 4,
+            "Name": "Isha Gupta",
+            "Branch": "ME",
+            "Score": 66.0,
+            "Status": "Inactive"
+        },
+        {
+            "ID": 6,
+            "Name": "Ananya Reddy",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 7,
+            "Name": "Vihaan Joshi",
+            "Branch": "ME",
+            "Score": 72.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 9,
+            "Name": "Arjun Mehta",
+            "Branch": "CE",
+            "Score": 83.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 10,
+            "Name": "Meera Iyer",
+            "Branch": "ECE",
+            "Score": 67.0,
+            "Status": "Inactive"
+        },
+        {
+            "ID": 12,
+            "Name": "Tara Das",
+            "Branch": "CSE",
+            "Score": 95.0,
+            "Status": "Active"
+        }
+    ]
+}
